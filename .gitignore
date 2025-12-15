@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+
+# MATLAB
+*.asv
+*.m~
+
+# Output / data
+*.dat
+*.csv
+*.txt
+*.log
+
+# Plots
+*.png
+*.jpg
+*.pdf
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Results File
+SimResultsOld/
+SimResults/
